@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-page: #ffffff;
+  --color-card: #fbfbfe;
+  --color-line: #e6e8f1;
+  --color-line-strong: #ccd1e0;
+
+  --color-heading: #11162a;
+  --color-body: #4b5469;
+  --color-muted: #6a7286;
+
+  --color-seat: #dde1ed;
+  --color-seat-off: #eff0f5;
+
+  --color-brand-50: #eff0fe;
+  --color-brand-500: #6366f1;
+  --color-brand-600: #4f46e5;
+  --color-brand-700: #4338ca;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--color-page);
+  color: var(--color-heading);
+}
+
+/* ผังที่นั่งต้องเลื่อนแนวนอนได้บนจอมือถือ แต่ไม่ต้องโชว์ scrollbar */
+.scrollbar-hidden {
+  scrollbar-width: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
